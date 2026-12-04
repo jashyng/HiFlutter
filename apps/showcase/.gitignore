@@ -1,0 +1,57 @@
+# Miscellaneous
+*.class
+*.log
+*.swp
+.DS_Store
+.swiftpm/
+
+# IntelliJ & VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Mobile archives & signing artifacts
+*.apk
+*.aab
+*.ap_
+*.ipa
+*.xcarchive/
+*.xcresult
+*.dSYM/
+*.dSYM.zip
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+key.properties
+ExportOptions*.plist
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+.widget_preview/
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release

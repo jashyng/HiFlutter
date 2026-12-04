@@ -1,0 +1,27 @@
+# Xcode & SwiftPM
+**/DerivedData/
+**/xcuserdata/
+xcschememanagement.plist
+
+# CocoaPods & Flutter build artifacts
+**/Pods/
+**/.symlinks/
+**/.generated/
+Flutter/App.framework
+Flutter/Flutter.framework
+Flutter/Flutter.podspec
+Flutter/Generated.xcconfig
+Flutter/ephemeral/
+Flutter/flutter_export_environment.sh
+Runner/GeneratedPluginRegistrant.*
+
+# iOS archives & signing artifacts
+*.ipa
+*.xcarchive/
+*.xcresult
+*.dSYM/
+*.dSYM.zip
+*.p8
+*.p12
+*.mobileprovision
+ExportOptions*.plist
