@@ -27,7 +27,7 @@
 - **全仓单版本与裸格式**：全部 20 个可发布包共享同一无 `v` 前缀、无预发布/构建后缀的裸 `x.y.z` 版本（Git 标签同用裸 `x.y.z`）。
 - **变更日志与兼容性唯一事实源**：根目录 `CHANGELOG.md`（简体中文，包含 `## [Unreleased]` 与各版本条目）是全仓版本更新说明的唯一事实源（各子包英文 `packages/*/CHANGELOG.md` 仍用于 pub.dev 发布）；`docs/compatibility.md` 维护环境依赖矩阵、三阶段兼容契约与消费项目迁移指南。凡涉及可感知行为变更或兼容性影响，须同步维护根 `CHANGELOG.md` 的 `## [Unreleased]` 与 `docs/compatibility.md`；`dart run tool/bump_version.dart` 会自动将根 `CHANGELOG.md` 的 `## [Unreleased]` 归档为 `## [<version>] - YYYY-MM-DD`，`dart run tool/check.dart` 的 `versions` 阶段会校验两份文件的完整性。
 - **升版权限与脚本门禁**：AI 仅可递增 `z`，切换演进阶段、修改 `x`/`y`、打标签或发 pub.dev 须获维护者明确同意；统一改版工具 `dart run tool/bump_version.dart` 默认拦截未显式传入 `--allow-xy-bump` 的 `x`/`y` 变更。
-- **规则触发指针**：调整包家族/子包结构或接口兼容性、跨项目沉淀通用能力、评估维护期新增功能、或切换演进阶段/`x.y.z` 版本批次前，读取 [`../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁`](../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁)（本机无同级目录时回退读取 GitHub `jashanyng/tech-specs` 同路径；与消费项目集成模式门禁正交），发版与维护分支细则见 `docs/engineering/release.md`。
+- **规则触发指针**：调整包家族/子包结构或接口兼容性、跨项目沉淀通用能力、评估维护期新增功能、或切换演进阶段/`x.y.z` 版本批次前，读取 [`../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁`](../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁)（本机无同级目录时回退读取 GitHub `jashyng/tech-specs` 同路径；与消费项目集成模式门禁正交），发版与维护分支细则见 `docs/engineering/release.md`。
 
 ## 验证门禁
 
@@ -51,7 +51,7 @@
 
 ### Issue tracker
 
-Issue 与 Spec 存放在 GitHub 仓库 `jashanyng/HiFlutter` 的 Issues 中，通过 `gh` CLI 操作。详见 `docs/agents/issue-tracker.md`。
+Issue 与 Spec 存放在 GitHub 仓库 `jashyng/HiFlutter` 的 Issues 中，通过 `gh` CLI 操作。详见 `docs/agents/issue-tracker.md`。
 
 ### Triage labels
 

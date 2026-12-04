@@ -3,8 +3,8 @@ description: >-
   shared_preferences adapter for hiflutter_store: persistent key-value
   storage on Android and iOS behind the HiKeyValueStore contract.
 version: 0.0.1
-repository: https://github.com/jashanyng/HiFlutter/tree/main/packages/hiflutter_store_prefs
-issue_tracker: https://github.com/jashanyng/HiFlutter/issues
+repository: https://github.com/jashyng/HiFlutter/tree/main/packages/hiflutter_store_prefs
+issue_tracker: https://github.com/jashyng/HiFlutter/issues
 topics:
   - storage
   - key-value

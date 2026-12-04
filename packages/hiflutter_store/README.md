@@ -1,6 +1,6 @@
 # hiflutter_store
 
-Pure Dart storage contracts of [HiFlutter](https://github.com/jashanyng/HiFlutter).
+Pure Dart storage contracts of [HiFlutter](https://github.com/jashyng/HiFlutter).
 It depends only on `hiflutter_base` and works in any Dart or Flutter project.
 
 ## Features

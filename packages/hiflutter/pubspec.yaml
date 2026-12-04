@@ -4,8 +4,8 @@ description: >-
   non-vendor adapters for logging, observability, networking, navigation,
   storage, device info, and Material 3 UI components.
 version: 0.0.1
-repository: https://github.com/jashanyng/HiFlutter/tree/main/packages/hiflutter
-issue_tracker: https://github.com/jashanyng/HiFlutter/issues
+repository: https://github.com/jashyng/HiFlutter/tree/main/packages/hiflutter
+issue_tracker: https://github.com/jashyng/HiFlutter/issues
 topics:
   - flutter
   - utilities

@@ -4,8 +4,8 @@ description: >-
   deep-link allow-listing, and router-agnostic navigation and link-opening
   interfaces.
 version: 0.0.1
-repository: https://github.com/jashanyng/HiFlutter/tree/main/packages/hiflutter_nav
-issue_tracker: https://github.com/jashanyng/HiFlutter/issues
+repository: https://github.com/jashyng/HiFlutter/tree/main/packages/hiflutter_nav
+issue_tracker: https://github.com/jashyng/HiFlutter/issues
 topics:
   - navigation
   - router

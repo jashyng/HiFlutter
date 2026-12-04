@@ -34,17 +34,14 @@ void main() {
       expect(extraArgs.exitCode, 64);
     });
 
-    test('uses jashanyng/HiFlutter as default upstream git URL', () async {
+    test('uses jashyng/HiFlutter as default upstream git URL', () async {
       expect(
         HiToolRunner.defaultGitUrl,
-        'https://github.com/jashanyng/HiFlutter.git',
+        'https://github.com/jashyng/HiFlutter.git',
       );
       final help = await ws.run(['mode', 'pin', '--help']);
       expect(help.exitCode, 0);
-      expect(
-        help.stdout,
-        contains('https://github.com/jashanyng/HiFlutter.git'),
-      );
+      expect(help.stdout, contains('https://github.com/jashyng/HiFlutter.git'));
     });
   });
 

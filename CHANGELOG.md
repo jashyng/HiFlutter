@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+- **仓库账号与版权迁移**：将仓库与全部 20 个子包的 GitHub 链接（`repository`、`issue_tracker` 及 `hiflutter_tool` 默认上游仓库地址 `https://github.com/jashyng/HiFlutter.git`）、`AGENTS.md` 与文档引用（`jashyng/HiFlutter`、`jashyng/tech-specs`）以及根与各子包 `LICENSE` 版权署名（`Jashon Yang`）统一迁移至 `jashyng`，制作期基线版本保持 `0.0.1` 不变。
+
 ## [0.0.1]
 
 HiFlutter 制作期初始基线，确立 Dart pub workspace 多包架构（20 个可发布包共享统一裸版本 `0.0.1`，另含不发布的本地示例 App `apps/showcase`）与全量 8 阶段门禁工具链（`tool/check.dart`）：
